@@ -116,6 +116,7 @@ Business_Data_Analysis/
     ├── yearly_sales_trend.png
     ├── yearly_profit_trend.png
     └── sales_vs_profit_by_category.png
+```
 
 ## How to Run the Project
 
@@ -127,15 +128,15 @@ pip install pandas numpy matplotlib seaborn sqlalchemy pymysql
 ```
 
 3. Install and configure MySQL Server.
-4. Note: Enter your local MySQL password when prompted.
-Do not upload or share your database password.
-5. Create the `business_analytics` database.
-6. Place the dataset in the project folder.
-7. Run the Python script:
+4. Create the `business_analytics` database.
+5. Place the dataset in the project folder.
+6. Run the Python script:
 
 ```bash
 python analysis.py
 ```
+
+**Note:** Enter your local MySQL password when prompted. Do not upload or share your database password.
 
 ## Conclusion
 
